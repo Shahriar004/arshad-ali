@@ -1,0 +1,13 @@
+কোন ফাইলে কী আছে
+index.html (হোম), about.html, career.html, academic.html, achievements.html, contact.html
+assets/js/config.js : নাম, ফোন, ইমেল, Facebook, YouTube, ছবি
+assets/js/main.js   : বোতাম, মেনু, ডার্ক মোড
+assets/css/         : ডিজাইন ও রং
+
+ছবি যোগ করা
+১. ছবির নাম দিন Arshad.jpg
+২. ছবিটি assets/images/ ফোল্ডারে রাখুন
+৩. index.html খুলে Ctrl + F5 চাপুন
+
+ইমেল ও YouTube
+assets/js/config.js খুলে email: "" এবং youtube: "" এর ভেতরে লিখুন, তারপর সেভ করুন।
